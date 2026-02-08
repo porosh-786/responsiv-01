@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            display: flex;
+            gap: 10px;
+        }
+
+        .left,
+        .right {
+            border: 1px solid plum;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 5px;
+        }
+        .left{
+            width: 40%;
+            background: gray;
+        }
+        .right{
+            width: 60%;
+            background: burlywood;
+        }
+        @media screen and (max-width: 576px){
+            .container{
+                flex-direction: column;
+            }
+            .left,
+            .right{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="left">
+            <p>Left</p>
+        </div>
+        <div class="right">
+            <p>Right</p>
+        </div>
+    </div>
+</body>
+
+</html>
